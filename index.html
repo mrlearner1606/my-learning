@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>My Learning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #1c1f24;
+      --surface: #262a31;
+      --surface-hover: #2f343c;
+      --on-surface: #e1e4ea;
+      --on-surface-variant: #a3aab6;
+      --outline-variant: #3a404a;
+      --primary: #78a9ff;
+      --primary-hover: #93bbff;
+      --font-body: 'IBM Plex Sans', sans-serif;
+      --font-label: 'IBM Plex Mono', monospace;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      line-height: 1.55;
+    }
+
+    .page {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 4rem;
+    }
+
+    .label {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+      margin: 0 0 0.5rem;
+    }
+
+    h1 {
+      font-weight: 300;
+      font-size: clamp(2rem, 1.4rem + 2.2vw, 2.75rem);
+      line-height: 1.15;
+      margin: 0 0 2rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--outline-variant);
+    }
+
+    h2 {
+      font-weight: 400;
+      font-size: 1.25rem;
+      margin: 2.5rem 0 1rem;
+    }
+
+    p { margin: 0 0 1rem; }
+
+    a { color: var(--primary); }
+    a:hover { color: var(--primary-hover); }
+
+    .link-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .link-list a {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      padding: 1rem 1.25rem;
+      background: var(--surface);
+      border-left: 3px solid transparent;
+      color: var(--on-surface);
+      text-decoration: none;
+      transition: background-color 120ms, border-color 120ms;
+    }
+
+    .link-list a:hover,
+    .link-list a:focus-visible {
+      background: var(--surface-hover);
+      border-left-color: var(--primary);
+      outline: none;
+    }
+
+    .link-name {
+      font-weight: 600;
+      font-size: 1.0625rem;
+    }
+
+    .link-desc {
+      font-size: 0.9375rem;
+      color: var(--on-surface-variant);
+    }
+
+    .link-url {
+      font-family: var(--font-label);
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      word-break: break-all;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <p class="label">Learning hub</p>
+    <h1>My Learning</h1>
+
+    <p>One stop shop for my learning notes. Each topic lives in its own repository; this page links to them.</p>
+
+    <h2>Topics</h2>
+    <ul class="link-list">
+      <li>
+        <a href="https://mrlearner1606.github.io/ai-system-design/" target="_blank" rel="noopener">
+          <span class="link-name">AI System Design</span>
+          <span class="link-desc">Study notes and lecture chapters, published site</span>
+          <span class="link-url">mrlearner1606.github.io/ai-system-design</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/mrlearner1606/ai-system-design" target="_blank" rel="noopener">
+          <span class="link-name">AI System Design (source repo)</span>
+          <span class="link-desc">Source code, chapters and history for the topic above</span>
+          <span class="link-url">github.com/mrlearner1606/ai-system-design</span>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
