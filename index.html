@@ -50,10 +50,10 @@
 
     h1 {
       font-weight: 300;
-      font-size: clamp(2rem, 1.4rem + 2.2vw, 2.75rem);
-      line-height: 1.15;
-      margin: 0 0 2rem;
-      padding-bottom: 1rem;
+      font-size: 1.25rem;
+      line-height: 1.2;
+      margin: 0 0 1.25rem;
+      padding-bottom: 0.6rem;
       border-bottom: 1px solid var(--outline-variant);
     }
 
@@ -79,9 +79,11 @@
 
     .link-list a {
       display: flex;
-      flex-direction: column;
-      gap: 0.25rem;
-      padding: 1rem 1.25rem;
+      flex-direction: row;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.25rem 0.75rem;
+      padding: 0.5rem 0.9rem;
       background: var(--surface);
       border-left: 3px solid transparent;
       color: var(--on-surface);
@@ -98,17 +100,18 @@
 
     .link-name {
       font-weight: 600;
-      font-size: 1.0625rem;
+      font-size: 0.9375rem;
+      white-space: nowrap;
     }
 
     .link-desc {
-      font-size: 0.9375rem;
+      font-size: 0.875rem;
       color: var(--on-surface-variant);
     }
 
     .link-url {
       font-family: var(--font-label);
-      font-size: 0.8125rem;
+      font-size: 0.75rem;
       color: var(--on-surface-variant);
       word-break: break-all;
     }
